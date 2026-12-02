@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#8b5cf6"><link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="stylesheet" href="/static/style.css"><title>امکانات بیشتر | برنامه‌یار</title>
+</head>
+<body class="more-page">
+<header><div><div>سلام {{username}}! ✨</div><h1>امکانات بیشتر 🌈</h1><p>هر بخشی رو خواستی انتخاب کن</p></div><a class="logout" href="/">خانه</a></header>
+<main>
+<a class="back-home" href="/">← بازگشت به صفحه اصلی</a>
+<div class="feature-grid" id="featureGrid">
+<button class="feature-tile pink" data-feature="weekly"><span>🗓️</span><b>برنامه‌ریزی هفتگی</b><small>برنامه روزهای هفته</small></button>
+<button class="feature-tile blue" data-feature="exams"><span>📝</span><b>برنامه امتحانات</b><small>تاریخ و درس امتحان‌ها</small></button>
+<button class="feature-tile lilac" data-feature="notes"><span>📒</span><b>یادداشت و جزوه</b><small>نکته‌ها و یادداشت‌ها</small></button>
+<button class="feature-tile mint" data-feature="stats"><span>📊</span><b>آمار ساعات مطالعه</b><small>گزارش زمان مطالعه</small></button>
+<button class="feature-tile orange" data-feature="timer"><span>⏱️</span><b>تایمر مطالعه</b><small>زمان‌سنج تمرکز</small></button>
+<button class="feature-tile yellow" data-feature="achievements"><span>🏆</span><b>دستاوردها و امتیازها</b><small>امتیازهای تلاش تو</small></button>
+<button class="feature-tile rose" data-feature="homework"><span>📚</span><b>مدیریت تکالیف</b><small>فهرست کارهای درسی</small></button>
+<button class="feature-tile teal" data-feature="goals"><span>🎯</span><b>هدف‌گذاری درسی</b><small>هدف‌های کوچک و بزرگ</small></button>
+<button class="feature-tile violet" data-feature="habits"><span>🌱</span><b>عادت‌های روزانه</b><small>پیگیری عادت‌های خوب</small></button>
+<button class="feature-tile peach" data-feature="books"><span>📖</span><b>مدیریت کتاب‌ها</b><small>کتاب‌های در حال مطالعه</small></button>
+</div>
+<section class="feature-panel card" id="featurePanel" hidden>
+<div class="panel-head"><button class="secondary" id="backToTiles">← همه امکانات</button><h2 id="panelTitle"></h2></div>
+<div id="panelBody"></div>
+</section>
+<p class="save-status muted" id="saveStatus" aria-live="polite">اطلاعات این صفحه برای حساب کاربری تو ذخیره می‌شود.</p>
+</main>
+<script src="/static/more.js"></script>
+</body></html>
